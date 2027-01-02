@@ -1,8 +1,8 @@
 {
- "key": "da30fea8",
+ "key": "bc541c82",
  "stars": 0,
- "contributions": 128,
- "repos": 3,
+ "contributions": 129,
+ "repos": 4,
  "followers": 1,
  "languages": [
   [
@@ -117,18 +117,27 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 2,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 5
  },
  "pins": [],
  "all": [
+  {
+   "name": "tinydroid-ar",
+   "url": "https://github.com/kyievdev/tinydroid-ar",
+   "text": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser (forked for translation).",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
   {
    "name": "kyievdev",
    "url": "https://github.com/kyievdev/kyievdev",
